@@ -26,8 +26,7 @@ I built this desktop app with a Scrum team for a software engineering course. St
 
 HydraDB turns everyday SQLite operations into Python method calls. A single `Schema` object can create tables, change columns, and return query results as dictionaries. [Package on PyPI](https://pypi.org/project/hydradb/)
 
-<details>
-<summary>Try HydraDB</summary>
+**Try HydraDB**
 
 ```bash
 python -m pip install hydradb
@@ -40,8 +39,6 @@ db = Schema("portfolio")
 db.add_table("projects")
 print(db.fetch_column_names("projects"))  # ['projects_id']
 ```
-
-</details>
 
 ## Credentials
 
